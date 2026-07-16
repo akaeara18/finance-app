@@ -1,0 +1,428 @@
+.app {
+
+  min-height:100vh;
+
+  background:#fff5f8;
+
+  padding:30px;
+
+  font-family:'Segoe UI', 'Montserrat', sans-serif;
+
+  color:#4a3040;
+
+}
+
+
+
+.card {
+
+  max-width:900px;
+
+  margin:auto;
+
+  background:white;
+
+  padding:25px;
+
+  border-radius:25px;
+
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+
+}
+
+
+
+h1 {
+
+  text-align:center;
+
+  font-size:28px;
+
+  margin-bottom:20px;
+
+}
+
+
+
+h2 {
+
+  font-size:20px;
+
+  margin-top:25px;
+
+}
+
+
+
+
+
+/* вкладки сверху */
+
+
+.tabs {
+
+  display:flex;
+
+  gap:10px;
+
+  margin-bottom:25px;
+
+}
+
+
+
+.tabs button {
+
+  flex:1;
+
+  background:#ffd6e5;
+
+  color:#b04b76;
+
+}
+
+
+
+.tabs .active-tab {
+
+  background:#e88bb0;
+
+  color:white;
+
+}
+
+
+
+
+
+/* доходы */
+
+
+.income {
+
+  display:flex;
+
+  gap:15px;
+
+  margin-top:20px;
+
+}
+
+
+
+.income div {
+
+  flex:1;
+
+}
+
+
+
+.income h3 {
+
+  font-size:14px;
+
+  margin-bottom:8px;
+
+}
+
+
+
+
+
+input, select {
+
+  width:100%;
+
+  box-sizing:border-box;
+
+  padding:12px;
+
+  border-radius:12px;
+
+  border:1px solid #f0b7cb;
+
+  background:#fff9fb;
+
+  font-size:14px;
+
+}
+
+
+
+input:focus,
+
+select:focus {
+
+  outline:none;
+
+  border-color:#e88bb0;
+
+}
+
+
+
+
+
+/* карточки итогов */
+
+
+.summary {
+
+  display:flex;
+
+  gap:15px;
+
+  margin-top:25px;
+
+}
+
+
+
+.summary > div {
+
+  flex:1;
+
+  background:#ffdce9;
+
+  padding:20px;
+
+  border-radius:20px;
+
+  text-align:center;
+
+  font-weight:bold;
+
+  color:#a74770;
+
+}
+
+
+
+.summary > div br + * {
+
+  font-size:20px;
+
+}
+
+
+
+
+
+
+
+button {
+
+  border:none;
+
+  padding:12px 20px;
+
+  border-radius:15px;
+
+  background:#e88bb0;
+
+  color:white;
+
+  cursor:pointer;
+
+  font-size:15px;
+
+  margin-top:15px;
+
+}
+
+
+
+button:hover {
+
+  opacity:0.85;
+
+}
+
+
+
+
+
+
+/* список расходов */
+
+
+.expense-card {
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  background:#fff1f6;
+
+  padding:15px;
+
+  border-radius:18px;
+
+  margin-top:12px;
+
+  border:1px solid #ffd1e1;
+
+}
+
+
+
+.expense-card span {
+
+  font-size:16px;
+
+}
+
+
+
+.expense-info {
+
+  line-height:1.5;
+
+}
+
+
+
+.expense-right {
+
+  text-align:right;
+
+}
+
+
+
+.expense-money {
+
+  color:#d85b7e;
+
+  font-weight:bold;
+
+}
+
+
+
+.edit-btn {
+
+  background:#f6b4ca;
+
+  padding:8px 12px;
+
+  margin-right:5px;
+
+}
+
+
+
+.delete-btn {
+
+  background:#e88b8b;
+
+  padding:8px 12px;
+
+}
+
+
+
+
+
+
+/* анализ */
+
+
+.analysis {
+
+  margin-top:20px;
+
+}
+
+
+
+.analysis .expense-card {
+
+  background:#fff5f8;
+
+}
+
+
+
+
+@media(max-width:700px){
+
+
+.income,
+
+.summary {
+
+  flex-direction:column;
+
+}
+
+
+}
+.expense-date {
+
+font-size:12px;
+
+color:#9b7a89;
+
+}
+
+
+
+.expense-category {
+
+display:inline-block;
+
+background:#ffd6e5;
+
+color:#b04b76;
+
+padding:5px 12px;
+
+border-radius:20px;
+
+margin:6px 0;
+
+font-size:13px;
+
+}
+
+
+
+.expense-name {
+
+font-size:16px;
+
+font-weight:500;
+
+}
+
+
+
+.expense-money {
+
+font-size:18px;
+
+font-weight:bold;
+
+color:#d85b7e;
+
+margin-bottom:8px;
+
+}
+
+
+
+.edit-btn,
+.delete-btn {
+
+font-size:12px;
+
+padding:7px 10px;
+
+margin-top:5px;
+
+}
+
